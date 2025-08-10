@@ -1,0 +1,16 @@
+D:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\bin\Debug\LojaBrinqueComigo.exe.config
+D:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\bin\Debug\LojaBrinqueComigo.exe
+D:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\bin\Debug\LojaBrinqueComigo.pdb
+D:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.csprojResolveAssemblyReference.cache
+D:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.MainForm.resources
+D:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.csproj.GenerateResource.Cache
+D:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.exe
+D:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.pdb
+E:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\bin\Debug\LojaBrinqueComigo.exe.config
+E:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\bin\Debug\LojaBrinqueComigo.exe
+E:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\bin\Debug\LojaBrinqueComigo.pdb
+E:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.csprojResolveAssemblyReference.cache
+E:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.MainForm.resources
+E:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.csproj.GenerateResource.Cache
+E:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.exe
+E:\TPA\LojaBrinqueComigo\LojaBrinqueComigo\obj\Debug\LojaBrinqueComigo.pdb

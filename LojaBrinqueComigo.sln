@@ -1,0 +1,18 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+# SharpDevelop 5.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LojaBrinqueComigo", "LojaBrinqueComigo\LojaBrinqueComigo.csproj", "{EA5BFB57-FCA3-4A3E-88ED-F5D7C0E1AA9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA5BFB57-FCA3-4A3E-88ED-F5D7C0E1AA9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA5BFB57-FCA3-4A3E-88ED-F5D7C0E1AA9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA5BFB57-FCA3-4A3E-88ED-F5D7C0E1AA9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA5BFB57-FCA3-4A3E-88ED-F5D7C0E1AA9F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
